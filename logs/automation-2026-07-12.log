@@ -1,0 +1,56 @@
+16:17:32.166 [main] INFO  testCases.TC002_LoginTest - ****Clicking on Login link****
+16:17:32.938 [main] INFO  testCases.TC002_LoginTest - ****LoginPage Opened****
+16:17:32.939 [main] INFO  testCases.TC002_LoginTest - ****Clicking on Email box****
+16:17:33.128 [main] INFO  testCases.TC002_LoginTest - ****Email Entered****
+16:17:33.129 [main] INFO  testCases.TC002_LoginTest - ****Clicking on Password box****
+16:17:33.274 [main] INFO  testCases.TC002_LoginTest - ****Password Entered****
+16:17:35.008 [main] INFO  testCases.TC002_LoginTest - ****Clicked on login btn****
+16:17:35.156 [main] INFO  testCases.TC002_LoginTest - *******complete TC002_LoginTest******
+16:54:51.790 [main] INFO  testCases.TC002_LoginTest - ****Starting TC002_LoginTest****
+16:54:51.817 [main] INFO  testCases.TC002_LoginTest - ****Clicking on MyAccount dropdown****
+16:54:51.945 [main] INFO  testCases.TC002_LoginTest - ****Clicking on Login link****
+16:54:52.204 [main] INFO  testCases.TC002_LoginTest - ****LoginPage Opened****
+16:54:52.210 [main] INFO  testCases.TC002_LoginTest - ****Clicking on Email box****
+16:54:52.334 [main] INFO  testCases.TC002_LoginTest - ****Email Entered****
+16:54:52.335 [main] INFO  testCases.TC002_LoginTest - ****Clicking on Password box****
+16:54:52.467 [main] INFO  testCases.TC002_LoginTest - ****Password Entered****
+16:54:53.718 [main] INFO  testCases.TC002_LoginTest - ****Clicked on login btn****
+16:54:53.794 [main] INFO  testCases.TC002_LoginTest - *******complete TC002_LoginTest******
+16:55:09.852 [main] INFO  testCases.TC002_LoginTest - ****Starting TC002_LoginTest****
+16:55:09.853 [main] INFO  testCases.TC002_LoginTest - ****Clicking on MyAccount dropdown****
+16:55:10.006 [main] INFO  testCases.TC002_LoginTest - ****Clicking on Login link****
+16:55:10.458 [main] INFO  testCases.TC002_LoginTest - ****LoginPage Opened****
+16:55:10.458 [main] INFO  testCases.TC002_LoginTest - ****Clicking on Email box****
+16:55:10.543 [main] INFO  testCases.TC002_LoginTest - ****Email Entered****
+16:55:10.543 [main] INFO  testCases.TC002_LoginTest - ****Clicking on Password box****
+16:55:10.717 [main] INFO  testCases.TC002_LoginTest - ****Password Entered****
+16:55:12.586 [main] INFO  testCases.TC002_LoginTest - ****Clicked on login btn****
+16:55:12.653 [main] INFO  testCases.TC002_LoginTest - *******complete TC002_LoginTest******
+20:26:21.574 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ******* 
+20:26:21.890 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on my account ******* 
+20:26:22.419 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on register link ******* 
+20:26:22.425 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Providing customer details ******* 
+20:26:25.350 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Validating expected result ******* 
+20:26:25.402 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** TC001 case execution complete ******* 
+20:26:28.408 [main] INFO  testCases.TC002_LoginTest - ****Starting TC002_LoginTest****
+20:26:28.409 [main] INFO  testCases.TC002_LoginTest - ****Clicking on MyAccount dropdown****
+20:26:28.566 [main] INFO  testCases.TC002_LoginTest - ****Clicking on Login link****
+20:26:28.969 [main] INFO  testCases.TC002_LoginTest - ****LoginPage Opened****
+20:26:28.978 [main] INFO  testCases.TC002_LoginTest - ****Clicking on Email box****
+20:26:29.125 [main] INFO  testCases.TC002_LoginTest - ****Email Entered****
+20:26:29.125 [main] INFO  testCases.TC002_LoginTest - ****Clicking on Password box****
+20:26:29.240 [main] INFO  testCases.TC002_LoginTest - ****Password Entered****
+20:26:29.398 [main] INFO  testCases.TC002_LoginTest - ****Clicked on login btn****
+20:26:30.433 [main] INFO  testCases.TC002_LoginTest - *******complete TC002_LoginTest******
+20:26:35.073 [main] INFO  testCases.TC003_LoginDDT - ****Starting TC003_LoginDDT *******
+20:26:37.662 [main] INFO  testCases.TC003_LoginDDT - ****Complete TC003_LoginDDT *******
+20:26:37.665 [main] INFO  testCases.TC003_LoginDDT - ****Starting TC003_LoginDDT *******
+20:26:40.397 [main] INFO  testCases.TC003_LoginDDT - ****Starting TC003_LoginDDT *******
+20:26:43.080 [main] INFO  testCases.TC003_LoginDDT - ****Starting TC003_LoginDDT *******
+20:26:54.837 [main] INFO  testCases.TC003_LoginDDT - ****Complete TC003_LoginDDT *******
+20:26:54.839 [main] INFO  testCases.TC003_LoginDDT - ****Starting TC003_LoginDDT *******
+20:46:14.010 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ******* 
+20:46:14.334 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on my account ******* 
+20:46:14.698 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on register link ******* 
+20:46:14.758 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Providing customer details ******* 
+20:46:16.987 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Validating expected result ******* 

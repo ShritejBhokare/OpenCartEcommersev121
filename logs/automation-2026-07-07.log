@@ -1,0 +1,44 @@
+22:43:52.538 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ******* 
+22:43:52.619 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on my account ******* 
+22:43:52.943 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on register link ******* 
+22:43:52.945 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Providing customer details ******* 
+22:43:54.241 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Validating expected result ******* 
+22:43:54.265 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** TC001 case execution complete ******* 
+23:01:39.198 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ******* 
+23:01:39.288 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on my account ******* 
+23:01:39.666 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on register link ******* 
+23:01:39.668 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Providing customer details ******* 
+23:01:41.920 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Validating expected result ******* 
+23:01:41.944 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** TC001 case execution complete ******* 
+23:02:55.502 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ******* 
+23:02:55.597 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on my account ******* 
+23:02:55.953 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on register link ******* 
+23:02:55.954 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Providing customer details ******* 
+23:02:58.277 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Validating expected result ******* 
+23:02:58.299 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** TC001 case execution complete ******* 
+23:07:33.152 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ******* 
+23:07:33.239 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on my account ******* 
+23:07:33.573 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on register link ******* 
+23:07:33.575 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Providing customer details ******* 
+23:07:34.843 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Validating expected result ******* 
+23:07:34.866 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** TC001 case execution complete ******* 
+23:07:36.927 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ******* 
+23:07:36.991 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on my account ******* 
+23:07:37.346 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on register link ******* 
+23:07:37.346 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Providing customer details ******* 
+23:07:38.654 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Validating expected result ******* 
+23:07:38.675 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** TC001 case execution complete ******* 
+23:07:43.078 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ******* 
+23:07:43.215 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on my account ******* 
+23:07:43.535 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** click on register link ******* 
+23:07:43.535 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Providing customer details ******* 
+23:07:44.573 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Validating expected result ******* 
+23:07:44.594 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** TC001 case execution complete ******* 
+23:09:56.530 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ******* 
+23:09:56.862 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ****** click on my account ******* 
+23:09:57.280 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ******* 
+23:09:57.415 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ****** click on my account ******* 
+23:09:57.475 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ****** click on register link ******* 
+23:09:57.479 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ****** Providing customer details ******* 
+23:09:57.941 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ****** click on register link ******* 
+23:09:57.942 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ****** Providing customer details ******* 
